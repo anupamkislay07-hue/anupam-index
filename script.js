@@ -1,22 +1,29 @@
 /* ==========================================================================
    ANUPAM KISLAY — INTERACTION SCRIPT
-   Sticky header shadow, mobile menu, active nav link, filters, reveal
+   Progress bar, sticky header, mobile menu, active nav, filters, reveal
    ========================================================================== */
 
 (function () {
   const header = document.getElementById('siteHeader');
+  const progress = document.getElementById('scrollProgress');
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const mobileNav = document.getElementById('mobileNav');
   const mobileLinks = Array.from(document.querySelectorAll('.mobile-nav-link'));
   const navLinks = Array.from(document.querySelectorAll('.nav-links a[data-nav]'));
   const sections = Array.from(document.querySelectorAll('section[id]'));
 
-  // 1. Sticky Header State
+  // 1. Sticky Header + Scroll Progress
   function onScroll() {
-    if (!header) return;
-    header.classList.toggle('is-scrolled', window.scrollY > 24);
+    if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+    if (progress) {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? window.scrollY / max : 0;
+      progress.style.width = Math.min(ratio * 100, 100) + '%';
+    }
   }
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
   onScroll();
 
   // 2. Mobile Menu Toggle
@@ -69,9 +76,7 @@
     reveals.forEach((el) => {
       if (!el.classList.contains('is-visible')) {
         const rect = el.getBoundingClientRect();
-        if (rect.top <= cutoff) {
-          el.classList.add('is-visible');
-        }
+        if (rect.top <= cutoff) el.classList.add('is-visible');
       }
     });
   }
@@ -95,7 +100,7 @@
     reveals.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // 5. Featured Work Filter Pills
+  // 5. Work Filter Pills
   const filterPills = Array.from(document.querySelectorAll('.filter-pill'));
   const workCards = Array.from(document.querySelectorAll('.work-card'));
 

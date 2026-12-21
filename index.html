@@ -3,28 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anupam Kislay — Portfolio</title>
-  <meta name="description" content="Personal portfolio of Anupam Kislay, student at Newton School of Technology. Interested in AI, Machine Learning, Python, NLP, and open-source development." />
-  <meta name="theme-color" content="#F6F5F0" />
+  <title>Anupam Kislay — AI &amp; Machine Learning Portfolio</title>
+  <meta name="description" content="Portfolio of Anupam Kislay, student at Newton School of Technology. AI, Machine Learning, Python and open-source coursework." />
+  <meta name="theme-color" content="#0A0C0F" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Floating Top Navigation Bar -->
+  <!-- FLOATING NAV -->
   <header class="site-header" id="siteHeader">
     <div class="nav-pill">
-      <a class="brand" href="#top">
-        <span class="brand-monogram" aria-hidden="true">A</span>
+      <a class="brand" href="#top" aria-label="Anupam Kislay home">
+        <span class="brand-mark" aria-hidden="true">AK</span>
         <span class="brand-name">Anupam Kislay</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#about" data-nav="about">About</a>
-        <a href="#work" data-nav="work">Featured Work</a>
+        <a href="#work" data-nav="work">Work</a>
         <a href="#skills" data-nav="skills">Skills</a>
         <a href="#learning" data-nav="learning">Learning</a>
         <a href="#contact" data-nav="contact">Contact</a>
@@ -41,158 +42,195 @@
       </div>
     </div>
 
-    <!-- Mobile Dropdown Sheet -->
     <div class="mobile-nav" id="mobileNav" aria-hidden="true">
       <a href="#about" class="mobile-nav-link">About</a>
-      <a href="#work" class="mobile-nav-link">Featured Work</a>
+      <a href="#work" class="mobile-nav-link">Work</a>
       <a href="#skills" class="mobile-nav-link">Skills</a>
-      <a href="#learning" class="mobile-nav-link">Currently Learning</a>
+      <a href="#learning" class="mobile-nav-link">Learning</a>
       <a href="#contact" class="mobile-nav-link">Contact</a>
       <div class="mobile-nav-footer">
-        <a href="./resume.html" class="pill-btn pill-primary">One-Page Resume ↗</a>
-        <a href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer" class="pill-btn pill-secondary">GitHub ↗</a>
+        <a href="./resume.html" class="pill-btn pill-primary">Resume ↗</a>
+        <a href="https://www.linkedin.com/in/anupam-kislay-069456435/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-ghost">LinkedIn ↗</a>
       </div>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- HERO SECTION -->
-    <section id="top" class="hero container">
-      <div class="hero-copy">
-        <div class="status-badge">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Newton School of Technology · Student</span>
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="hero-glow glow-a" aria-hidden="true"></div>
+      <div class="hero-glow glow-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to internships · Newton School of Technology</span>
+          </div>
+
+          <p class="hero-hello">Hi, I’m Anupam Kislay.</p>
+
+          <h1 class="hero-title">
+            I learn AI in public — <em>one pull request at a time.</em>
+          </h1>
+
+          <p class="hero-lead">
+            A student at <strong>Newton School of Technology</strong> exploring Artificial Intelligence, Machine Learning, Python and open-source work. My focus so far: completing all five rounds of the Hugging Face coursework as real GitHub pull requests.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#work" class="pill-btn pill-primary">
+              <span>See my work</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="./resume.html" class="pill-btn pill-outline">
+              <span>View resume</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Contact links">
+            <a href="mailto:anupamkislay07@gmail.com" class="social-chip">
+              <span class="social-dot dot-lime" aria-hidden="true"></span>
+              <span>anupamkislay07@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/anupam-kislay-069456435/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span class="social-dot dot-violet" aria-hidden="true"></span>
+              <span>LinkedIn ↗</span>
+            </a>
+            <a href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span class="social-dot dot-amber" aria-hidden="true"></span>
+              <span>GitHub ↗</span>
+            </a>
+          </div>
         </div>
 
-        <h1 class="hero-title">
-          Learning AI <em>by reading, verifying &amp; fixing</em> in public.
-        </h1>
-
-        <p class="hero-lead">
-          Hi, I’m <strong>Anupam Kislay</strong>. I’m exploring artificial intelligence, machine learning, Python, and open-source development—starting with five documented pull requests for the Hugging Face Course.
-        </p>
-
-        <div class="hero-cta-row">
-          <a href="#work" class="pill-btn pill-primary">
-            <span>Explore Featured Work</span>
-            <span aria-hidden="true">↓</span>
-          </a>
-          <a href="./resume.html" class="pill-btn pill-secondary">
-            <span>One-Page Resume</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer" class="text-link">
-            <span>GitHub Profile</span>
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-
-        <div class="hero-metrics" aria-label="Coursework summary">
-          <div class="metric">
-            <span class="metric-value">05 / 05</span>
-            <span class="metric-label">Assignment rounds submitted</span>
-          </div>
-          <div class="metric-divider" aria-hidden="true"></div>
-          <div class="metric">
-            <span class="metric-value">nst-org</span>
-            <span class="metric-label">Hugging Face Course repo</span>
-          </div>
-          <div class="metric-divider" aria-hidden="true"></div>
-          <div class="metric">
-            <span class="metric-value">AI &amp; NLP</span>
-            <span class="metric-label">Core areas of study</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Studio Portrait Card -->
-      <div class="hero-portrait-col">
-        <div class="portrait-card">
-          <div class="portrait-backdrop">
-            <img
-              src="./assets/anupam.jpg"
-              alt="Portrait of Anupam Kislay"
-              class="portrait-img"
-              width="397"
-              height="512"
-              loading="eager"
-            />
-          </div>
-          <div class="portrait-caption">
-            <div>
-              <p class="portrait-name">Anupam Kislay</p>
-              <p class="portrait-role">AI / ML &amp; Open Source Learner</p>
+        <div class="hero-portrait-col">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="./assets/anupam.jpg"
+                alt="Portrait of Anupam Kislay"
+                class="portrait-img"
+                width="397"
+                height="512"
+                loading="eager"
+              />
+              <span class="portrait-badge">
+                <span class="badge-check" aria-hidden="true">✓</span>
+                5 / 5 rounds submitted
+              </span>
             </div>
-            <span class="portrait-pill">2026</span>
+            <div class="portrait-caption">
+              <div>
+                <p class="portrait-name">Anupam Kislay</p>
+                <p class="portrait-role">AI / ML &amp; Open Source Learner</p>
+              </div>
+              <span class="portrait-year">2026</span>
+            </div>
           </div>
-        </div>
-
-        <div class="floating-note">
-          <span class="note-kicker">LATEST SUBMISSION</span>
-          <a href="https://github.com/nst-org/huggingface-course/pull/51" target="_blank" rel="noopener noreferrer" class="note-link">
-            Round 5 — FAISS Search · PR #51 ↗
-          </a>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT & LEARNING ARC -->
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Python</span><span>◆</span>
+        <span>Git &amp; GitHub</span><span>◆</span>
+        <span>Transformers</span><span>◆</span>
+        <span>Datasets</span><span>◆</span>
+        <span>FAISS</span><span>◆</span>
+        <span>Semantic Search</span><span>◆</span>
+        <span>Markdown</span><span>◆</span>
+        <span>Open Source</span><span>◆</span>
+        <span>Python</span><span>◆</span>
+        <span>Git &amp; GitHub</span><span>◆</span>
+        <span>Transformers</span><span>◆</span>
+        <span>Datasets</span><span>◆</span>
+        <span>FAISS</span><span>◆</span>
+        <span>Semantic Search</span><span>◆</span>
+        <span>Markdown</span><span>◆</span>
+        <span>Open Source</span><span>◆</span>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <section class="stats-band container" aria-label="At a glance">
+      <div class="stat">
+        <span class="stat-num">05</span>
+        <span class="stat-label">Assignment rounds completed</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">05</span>
+        <span class="stat-label">Pull requests on GitHub</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">03</span>
+        <span class="stat-label">Core focus areas</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">Curiosity to keep going</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
     <section id="about" class="section container">
       <div class="section-head">
         <p class="section-kicker">01 — About</p>
-        <h2 class="section-title">Grounded in fundamentals, open to <em>review.</em></h2>
+        <h2 class="section-title">Grounded in basics, <em>curious by default.</em></h2>
       </div>
 
       <div class="about-layout">
         <div class="about-narrative reveal">
           <p class="about-highlight">
-            I believe strong engineering starts with honesty about what you know—and discipline in how you learn what comes next.
+            I believe good engineering starts with honesty about what you know — and discipline in learning what comes next.
           </p>
           <p>
-            I am a student at <strong>Newton School of Technology</strong> with a growing focus on AI, Machine Learning, Python, and open-source collaboration. My main project so far is the <strong>Hugging Face Course</strong> assignment, where I completed all five progressive rounds and submitted each one as a GitHub pull request for instructor review.
+            I am a student at <strong>Newton School of Technology</strong> with a growing focus on AI, Machine Learning, Python and open-source collaboration. My main project so far is the <strong>Hugging Face Course</strong> assignment, where I completed all five rounds and submitted each one as a GitHub pull request for instructor review.
           </p>
           <p>
-            This portfolio keeps things intentionally authentic: every link points to real coursework I submitted, and every skill reflects what I genuinely practice.
+            Every link on this page points to real coursework I submitted, and every skill listed is something I actually practice. No filler projects, no invented numbers.
           </p>
         </div>
 
         <aside class="journey-card reveal" aria-label="Hugging Face coursework progression">
           <div class="journey-head">
             <span class="journey-label">COURSEWORK ARC</span>
-            <span class="journey-count">5 Rounds</span>
+            <span class="journey-count">5 ROUNDS</span>
           </div>
           <ol class="journey-list">
             <li>
-              <span class="journey-dot"></span>
+              <span class="journey-step">01</span>
               <div>
                 <strong>Understand</strong>
                 <span>Transformer Models · PR #29</span>
               </div>
             </li>
             <li>
-              <span class="journey-dot"></span>
+              <span class="journey-step">02</span>
               <div>
                 <strong>Verify</strong>
                 <span>Claim Verification · PR #32</span>
               </div>
             </li>
             <li>
-              <span class="journey-dot"></span>
+              <span class="journey-step">03</span>
               <div>
                 <strong>Limits</strong>
                 <span>Dataset Limitations · PR #48</span>
               </div>
             </li>
             <li>
-              <span class="journey-dot"></span>
+              <span class="journey-step">04</span>
               <div>
                 <strong>Fix</strong>
                 <span>German Lesson Fix · PR #50</span>
               </div>
             </li>
             <li>
-              <span class="journey-dot is-active"></span>
+              <span class="journey-step is-active">05</span>
               <div>
                 <strong>Improve</strong>
                 <span>FAISS Search · PR #51</span>
@@ -203,12 +241,12 @@
       </div>
     </section>
 
-    <!-- FEATURED WORK BENTO -->
+    <!-- FEATURED WORK -->
     <section id="work" class="section container">
       <div class="section-head section-head-split">
         <div>
           <p class="section-kicker">02 — Featured Work</p>
-          <h2 class="section-title">Hugging Face Course <em>Rounds</em></h2>
+          <h2 class="section-title">Hugging Face Course <em>rounds</em></h2>
         </div>
 
         <div class="filter-pills" role="tablist" aria-label="Filter rounds">
@@ -222,45 +260,43 @@
       </div>
 
       <p class="section-subcopy">
-        All five rounds were submitted on <code>nst-org/huggingface-course</code> for instructor review. Select any phase above to filter or open the pull request directly on GitHub.
+        All five rounds were submitted on <code>nst-org/huggingface-course</code> for instructor review. Filter by phase or open any pull request directly on GitHub.
       </p>
 
-      <div class="bento-grid" id="bentoGrid">
+      <div class="work-grid" id="bentoGrid">
 
-        <!-- Round 1 — Wide Forest Featured Card -->
-        <article class="work-card card-wide card-forest reveal" data-category="understand">
+        <article class="work-card work-large reveal" data-category="understand">
           <div class="work-card-top">
-            <span class="round-chip chip-light">Round 01 · Understand</span>
-            <span class="pr-chip chip-light">PR #29</span>
+            <span class="work-index">01</span>
+            <span class="round-chip">Understand</span>
           </div>
           <div class="work-card-body">
             <h3 class="work-title">Transformer Models</h3>
             <p class="work-desc">
-              Foundational study of Transformer models inside the Hugging Face ecosystem—exploring model architecture concepts, NLP workflows, and how pre-trained models fit into practical assignments.
+              Foundational study of Transformer models in the Hugging Face ecosystem — architecture concepts, NLP workflows and how pre-trained models fit into practical work.
             </p>
           </div>
           <div class="work-card-foot">
             <div class="work-tags">
               <span>Transformers</span>
-              <span>GitHub PR</span>
+              <span>NLP</span>
               <span>Markdown</span>
             </div>
-            <a class="work-cta cta-light" href="https://github.com/nst-org/huggingface-course/pull/29" target="_blank" rel="noopener noreferrer">
-              Open PR #29 ↗
+            <a class="work-cta" href="https://github.com/nst-org/huggingface-course/pull/29" target="_blank" rel="noopener noreferrer">
+              PR #29 ↗
             </a>
           </div>
         </article>
 
-        <!-- Round 2 -->
         <article class="work-card reveal" data-category="verify">
           <div class="work-card-top">
-            <span class="round-chip">Round 02 · Verify</span>
-            <span class="pr-chip">PR #32</span>
+            <span class="work-index">02</span>
+            <span class="round-chip">Verify</span>
           </div>
           <div class="work-card-body">
             <h3 class="work-title">Claim Verification</h3>
             <p class="work-desc">
-              Careful review and fact-checking of technical claims against source course material, submitted with clear written documentation.
+              Careful review and fact-checking of technical claims against source course material, submitted with clear written notes.
             </p>
           </div>
           <div class="work-card-foot">
@@ -269,21 +305,20 @@
               <span>Review</span>
             </div>
             <a class="work-cta" href="https://github.com/nst-org/huggingface-course/pull/32" target="_blank" rel="noopener noreferrer">
-              Open PR #32 ↗
+              PR #32 ↗
             </a>
           </div>
         </article>
 
-        <!-- Round 3 -->
-        <article class="work-card card-sage reveal" data-category="limits">
+        <article class="work-card reveal" data-category="limits">
           <div class="work-card-top">
-            <span class="round-chip">Round 03 · Limits</span>
-            <span class="pr-chip">PR #48</span>
+            <span class="work-index">03</span>
+            <span class="round-chip">Limits</span>
           </div>
           <div class="work-card-body">
             <h3 class="work-title">Dataset Limitations</h3>
             <p class="work-desc">
-              Identifying and explaining dataset boundaries, caveats, and edge cases to understand where machine learning data can fall short.
+              Explaining dataset boundaries, caveats and edge cases to understand where machine learning data can fall short.
             </p>
           </div>
           <div class="work-card-foot">
@@ -292,21 +327,20 @@
               <span>Analysis</span>
             </div>
             <a class="work-cta" href="https://github.com/nst-org/huggingface-course/pull/48" target="_blank" rel="noopener noreferrer">
-              Open PR #48 ↗
+              PR #48 ↗
             </a>
           </div>
         </article>
 
-        <!-- Round 4 -->
         <article class="work-card reveal" data-category="fix">
           <div class="work-card-top">
-            <span class="round-chip">Round 04 · Fix</span>
-            <span class="pr-chip">PR #50</span>
+            <span class="work-index">04</span>
+            <span class="round-chip">Fix</span>
           </div>
           <div class="work-card-body">
             <h3 class="work-title">German Lesson Fix</h3>
             <p class="work-desc">
-              A targeted open-source documentation fix for the German course lesson—practicing clean Markdown edits and focused pull requests.
+              A focused open-source documentation fix for the German course lesson — clean Markdown edits and a small, precise pull request.
             </p>
           </div>
           <div class="work-card-foot">
@@ -315,21 +349,20 @@
               <span>Open Source</span>
             </div>
             <a class="work-cta" href="https://github.com/nst-org/huggingface-course/pull/50" target="_blank" rel="noopener noreferrer">
-              Open PR #50 ↗
+              PR #50 ↗
             </a>
           </div>
         </article>
 
-        <!-- Round 5 — Wide Amber Accent Card -->
-        <article class="work-card card-wide card-sand reveal" data-category="improve">
+        <article class="work-card work-large work-accent reveal" data-category="improve">
           <div class="work-card-top">
-            <span class="round-chip chip-amber">Round 05 · Improve</span>
-            <span class="pr-chip">PR #51</span>
+            <span class="work-index">05</span>
+            <span class="round-chip chip-accent">Improve</span>
           </div>
           <div class="work-card-body">
             <h3 class="work-title">FAISS Search</h3>
             <p class="work-desc">
-              Improving semantic search coursework built around FAISS vector indexing—connecting text embeddings with practical retrieval techniques across the final assignment round.
+              Improving semantic search coursework built around FAISS vector indexing — connecting text embeddings with practical retrieval techniques in the final round.
             </p>
           </div>
           <div class="work-card-foot">
@@ -338,8 +371,8 @@
               <span>Semantic Search</span>
               <span>NLP</span>
             </div>
-            <a class="work-cta cta-dark" href="https://github.com/nst-org/huggingface-course/pull/51" target="_blank" rel="noopener noreferrer">
-              Open PR #51 ↗
+            <a class="work-cta cta-solid" href="https://github.com/nst-org/huggingface-course/pull/51" target="_blank" rel="noopener noreferrer">
+              PR #51 ↗
             </a>
           </div>
         </article>
@@ -357,12 +390,13 @@
       <div class="skills-split">
         <div class="skill-group reveal">
           <h3 class="skill-group-title">Collaboration &amp; Documentation</h3>
+
           <div class="skill-item">
             <div class="skill-item-top">
               <span class="skill-item-name">GitHub</span>
               <span class="skill-stage">Working</span>
             </div>
-            <p class="skill-item-desc">Pull requests, coursework submissions, and profile READMEs.</p>
+            <p class="skill-item-desc">Pull requests, coursework submissions and profile READMEs.</p>
             <div class="skill-meter" aria-hidden="true"><span style="width: 72%"></span></div>
           </div>
 
@@ -371,48 +405,58 @@
               <span class="skill-item-name">Markdown</span>
               <span class="skill-stage">Working</span>
             </div>
-            <p class="skill-item-desc">Clear structured documentation, lesson edits, and notes.</p>
+            <p class="skill-item-desc">Clear structured documentation, lesson edits and notes.</p>
             <div class="skill-meter" aria-hidden="true"><span style="width: 75%"></span></div>
           </div>
 
           <div class="skill-item">
             <div class="skill-item-top">
-              <span class="skill-item-name">Git Basics</span>
+              <span class="skill-item-name">Git</span>
               <span class="skill-stage">Foundational</span>
             </div>
-            <p class="skill-item-desc">Branches, commits, syncing forks, and submitting PRs.</p>
+            <p class="skill-item-desc">Branches, commits, syncing forks and submitting PRs.</p>
             <div class="skill-meter" aria-hidden="true"><span style="width: 58%"></span></div>
           </div>
         </div>
 
         <div class="skill-group reveal">
           <h3 class="skill-group-title">AI &amp; Programming Foundations</h3>
+
           <div class="skill-item">
             <div class="skill-item-top">
-              <span class="skill-item-name">Python Basics</span>
-              <span class="skill-stage stage-amber">Learning</span>
+              <span class="skill-item-name">Python</span>
+              <span class="skill-stage stage-violet">Learning</span>
             </div>
-            <p class="skill-item-desc">Core syntax, reading scripts, and building daily fluency.</p>
-            <div class="skill-meter meter-amber" aria-hidden="true"><span style="width: 48%"></span></div>
+            <p class="skill-item-desc">Core syntax, reading scripts and building daily fluency.</p>
+            <div class="skill-meter meter-violet" aria-hidden="true"><span style="width: 48%"></span></div>
           </div>
 
           <div class="skill-item">
             <div class="skill-item-top">
               <span class="skill-item-name">Transformer Basics</span>
-              <span class="skill-stage stage-amber">Learning</span>
+              <span class="skill-stage stage-violet">Learning</span>
             </div>
-            <p class="skill-item-desc">Coursework foundations on models, datasets, and search.</p>
-            <div class="skill-meter meter-amber" aria-hidden="true"><span style="width: 50%"></span></div>
+            <p class="skill-item-desc">Coursework foundations on models, datasets and search.</p>
+            <div class="skill-meter meter-violet" aria-hidden="true"><span style="width: 50%"></span></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-item-top">
+              <span class="skill-item-name">Semantic Search &amp; FAISS</span>
+              <span class="skill-stage stage-violet">Learning</span>
+            </div>
+            <p class="skill-item-desc">Embeddings and vector retrieval from the final course round.</p>
+            <div class="skill-meter meter-violet" aria-hidden="true"><span style="width: 42%"></span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CURRENTLY LEARNING (DARK PINE BAND) -->
+    <!-- CURRENTLY LEARNING -->
     <section id="learning" class="section container">
-      <div class="pine-panel">
-        <div class="pine-head">
-          <p class="section-kicker kicker-light">04 — Currently Learning</p>
+      <div class="panel">
+        <div class="panel-head">
+          <p class="section-kicker kicker-lime">04 — Currently Learning</p>
           <h2 class="section-title title-light">Next chapters in my <em>study log</em></h2>
         </div>
 
@@ -420,49 +464,59 @@
           <article class="learning-card reveal">
             <span class="learning-num">01</span>
             <h3>Python</h3>
-            <p>Strengthening core programming fundamentals to move steadily from coursework examples to independent scripts and small projects.</p>
+            <p>Strengthening core programming fundamentals to move from coursework examples to independent scripts and small projects.</p>
           </article>
 
           <article class="learning-card reveal">
             <span class="learning-num">02</span>
             <h3>Machine Learning</h3>
-            <p>Building intuition around how models learn from data, why dataset limits matter, and how to verify claims critically.</p>
+            <p>Building intuition for how models learn from data, why dataset limits matter and how to verify claims critically.</p>
           </article>
 
           <article class="learning-card reveal">
             <span class="learning-num">03</span>
             <h3>Natural Language Processing</h3>
-            <p>Continuing beyond the Hugging Face course into Transformers, text representations, and FAISS semantic search.</p>
+            <p>Continuing beyond the Hugging Face course into Transformers, text representations and FAISS semantic search.</p>
           </article>
         </div>
 
-        <p class="pine-footnote">
-          Honest scope: this portfolio documents my verified coursework and active learning path—no invented metrics or placeholder projects.
+        <p class="panel-footnote">
+          Honest scope: this portfolio documents verified coursework and an active learning path — no invented metrics or placeholder projects.
         </p>
       </div>
     </section>
 
-    <!-- CONTACT & FOOTER -->
+    <!-- CONTACT -->
     <section id="contact" class="section container contact-section">
-      <div class="contact-card reveal">
-        <div class="contact-copy">
-          <p class="section-kicker">05 — Contact &amp; Review</p>
-          <h2 class="contact-title">Always happy to connect &amp; <em>learn.</em></h2>
-          <p class="contact-desc">
-            Prepared for academic review at Newton School of Technology. Browse my submitted pull requests on GitHub or open the print-ready one-page resume.
-          </p>
-        </div>
+      <div class="contact-head">
+        <p class="section-kicker">05 — Contact</p>
+        <h2 class="contact-title">Let’s connect and <em>build together.</em></h2>
+        <p class="contact-desc">
+          Open to internships, mentors and collaborative learning. Reach me by email or connect on LinkedIn.
+        </p>
+      </div>
 
-        <div class="contact-links">
-          <a class="contact-tile tile-forest" href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer">
-            <span class="tile-label">GITHUB PROFILE</span>
-            <span class="tile-value">anupamkislay07-hue ↗</span>
-          </a>
-          <a class="contact-tile" href="./resume.html">
-            <span class="tile-label">ONE-PAGE RESUME</span>
-            <span class="tile-value">Open printable CV ↗</span>
-          </a>
-        </div>
+      <div class="contact-grid">
+        <a class="contact-tile tile-lime" href="mailto:anupamkislay07@gmail.com">
+          <span class="tile-label">EMAIL</span>
+          <span class="tile-value">anupamkislay07@gmail.com</span>
+          <span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="contact-tile" href="https://www.linkedin.com/in/anupam-kislay-069456435/" target="_blank" rel="noopener noreferrer">
+          <span class="tile-label">LINKEDIN</span>
+          <span class="tile-value">anupam-kislay-069456435</span>
+          <span class="tile-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-tile" href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer">
+          <span class="tile-label">GITHUB</span>
+          <span class="tile-value">anupamkislay07-hue</span>
+          <span class="tile-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-tile" href="./resume.html">
+          <span class="tile-label">RESUME</span>
+          <span class="tile-value">One-page CV</span>
+          <span class="tile-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
 
       <footer class="site-footer">

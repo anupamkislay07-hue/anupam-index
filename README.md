@@ -1,10 +1,12 @@
-# Anupam Kislay — Personal Portfolio (`anupam-index`)
+# Anupam Kislay — Portfolio & Resume (`anupam-index`)
 
-Personal portfolio and printable one-page resume for **Anupam Kislay**, student at Newton School of Technology.
+Personal portfolio and one-page resume for **Anupam Kislay**, student at Newton School of Technology.
 
 - **Live Portfolio:** https://anupamkislay07-hue.github.io/anupam-index/
-- **One-Page Resume:** https://anupamkislay07-hue.github.io/anupam-index/resume.html
-- **GitHub Profile:** https://github.com/anupamkislay07-hue
+- **Resume:** https://anupamkislay07-hue.github.io/anupam-index/resume.html
+- **Email:** anupamkislay07@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/anupam-kislay-069456435/
+- **GitHub:** https://github.com/anupamkislay07-hue
 
 ## Featured Coursework (`nst-org/huggingface-course`)
 - Round 01 — Understand: [PR #29](https://github.com/nst-org/huggingface-course/pull/29)
@@ -12,3 +14,10 @@ Personal portfolio and printable one-page resume for **Anupam Kislay**, student 
 - Round 03 — Limits: [PR #48](https://github.com/nst-org/huggingface-course/pull/48)
 - Round 04 — Fix: [PR #50](https://github.com/nst-org/huggingface-course/pull/50)
 - Round 05 — Improve: [PR #51](https://github.com/nst-org/huggingface-course/pull/51)
+
+## Files
+- `index.html` — portfolio page
+- `resume.html` — one-page resume (print / save as PDF)
+- `styles.css` — portfolio styles
+- `script.js` — navigation, filters and scroll effects
+- `assets/anupam.jpg` — profile photo
