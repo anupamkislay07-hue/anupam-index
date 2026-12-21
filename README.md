@@ -8,6 +8,12 @@ Personal portfolio and one-page resume for **Anupam Kislay**, student at Newton 
 - **LinkedIn:** https://www.linkedin.com/in/anupam-kislay-069456435/
 - **GitHub:** https://github.com/anupamkislay07-hue
 
+## Highlights
+- Completed all 5 rounds of the Hugging Face Course (`nst-org/huggingface-course`).
+- Sports lover: Chess.com highest rating **1300**.
+- Silver medal in college volleyball at **GC 2.0**.
+- Portfolio has a light theme (default) and a dark theme toggle.
+
 ## Featured Coursework (`nst-org/huggingface-course`)
 - Round 01 — Understand: [PR #29](https://github.com/nst-org/huggingface-course/pull/29)
 - Round 02 — Verify: [PR #32](https://github.com/nst-org/huggingface-course/pull/32)
@@ -18,6 +24,6 @@ Personal portfolio and one-page resume for **Anupam Kislay**, student at Newton 
 ## Files
 - `index.html` — portfolio page
 - `resume.html` — one-page resume (print / save as PDF)
-- `styles.css` — portfolio styles
-- `script.js` — navigation, filters and scroll effects
+- `styles.css` — portfolio styles (light + dark themes)
+- `script.js` — theme toggle, navigation, filters and scroll effects
 - `assets/anupam.jpg` — profile photo

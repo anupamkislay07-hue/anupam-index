@@ -1,14 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Anupam Kislay — AI &amp; Machine Learning Portfolio</title>
-  <meta name="description" content="Portfolio of Anupam Kislay, student at Newton School of Technology. AI, Machine Learning, Python and open-source coursework." />
-  <meta name="theme-color" content="#0A0C0F" />
+  <meta name="description" content="Portfolio of Anupam Kislay, student at Newton School of Technology. AI, Machine Learning, Python, open-source coursework and sports." />
+  <meta name="theme-color" content="#F5F3EC" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ak-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.setAttribute('data-theme', saved);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -27,11 +35,15 @@
         <a href="#about" data-nav="about">About</a>
         <a href="#work" data-nav="work">Work</a>
         <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#sports" data-nav="sports">Sports</a>
         <a href="#learning" data-nav="learning">Learning</a>
         <a href="#contact" data-nav="contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">☾</span>
+        </button>
         <a class="nav-resume-btn" href="./resume.html">
           <span>Resume</span>
           <span aria-hidden="true">↗</span>
@@ -46,6 +58,7 @@
       <a href="#about" class="mobile-nav-link">About</a>
       <a href="#work" class="mobile-nav-link">Work</a>
       <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#sports" class="mobile-nav-link">Sports</a>
       <a href="#learning" class="mobile-nav-link">Learning</a>
       <a href="#contact" class="mobile-nav-link">Contact</a>
       <div class="mobile-nav-footer">
@@ -75,7 +88,7 @@
           </h1>
 
           <p class="hero-lead">
-            A student at <strong>Newton School of Technology</strong> exploring Artificial Intelligence, Machine Learning, Python and open-source work. My focus so far: completing all five rounds of the Hugging Face coursework as real GitHub pull requests.
+            A student at <strong>Newton School of Technology</strong> exploring Artificial Intelligence, Machine Learning, Python and open-source work. I completed all five rounds of the Hugging Face coursework as real GitHub pull requests. Outside tech, I am a <strong>sports lover</strong>.
           </p>
 
           <div class="hero-cta-row">
@@ -124,7 +137,7 @@
             <div class="portrait-caption">
               <div>
                 <p class="portrait-name">Anupam Kislay</p>
-                <p class="portrait-role">AI / ML &amp; Open Source Learner</p>
+                <p class="portrait-role">AI / ML Learner · Sports Lover</p>
               </div>
               <span class="portrait-year">2026</span>
             </div>
@@ -139,18 +152,18 @@
         <span>Python</span><span>◆</span>
         <span>Git &amp; GitHub</span><span>◆</span>
         <span>Transformers</span><span>◆</span>
-        <span>Datasets</span><span>◆</span>
+        <span>Chess.com · 1300</span><span>◆</span>
+        <span>Volleyball · GC 2.0</span><span>◆</span>
         <span>FAISS</span><span>◆</span>
         <span>Semantic Search</span><span>◆</span>
-        <span>Markdown</span><span>◆</span>
         <span>Open Source</span><span>◆</span>
         <span>Python</span><span>◆</span>
         <span>Git &amp; GitHub</span><span>◆</span>
         <span>Transformers</span><span>◆</span>
-        <span>Datasets</span><span>◆</span>
+        <span>Chess.com · 1300</span><span>◆</span>
+        <span>Volleyball · GC 2.0</span><span>◆</span>
         <span>FAISS</span><span>◆</span>
         <span>Semantic Search</span><span>◆</span>
-        <span>Markdown</span><span>◆</span>
         <span>Open Source</span><span>◆</span>
       </div>
     </div>
@@ -166,12 +179,12 @@
         <span class="stat-label">Pull requests on GitHub</span>
       </div>
       <div class="stat">
-        <span class="stat-num">03</span>
-        <span class="stat-label">Core focus areas</span>
+        <span class="stat-num">1300</span>
+        <span class="stat-label">Highest rating on Chess.com</span>
       </div>
       <div class="stat">
-        <span class="stat-num">∞</span>
-        <span class="stat-label">Curiosity to keep going</span>
+        <span class="stat-num">🥈</span>
+        <span class="stat-label">Silver medal · GC 2.0 volleyball</span>
       </div>
     </section>
 
@@ -191,7 +204,7 @@
             I am a student at <strong>Newton School of Technology</strong> with a growing focus on AI, Machine Learning, Python and open-source collaboration. My main project so far is the <strong>Hugging Face Course</strong> assignment, where I completed all five rounds and submitted each one as a GitHub pull request for instructor review.
           </p>
           <p>
-            Every link on this page points to real coursework I submitted, and every skill listed is something I actually practice. No filler projects, no invented numbers.
+            I am also a <strong>sports lover</strong>. I play chess on Chess.com with a highest rating of 1300, and I won a <strong>silver medal</strong> in college volleyball at our college tournament, <strong>GC 2.0</strong>.
           </p>
         </div>
 
@@ -452,11 +465,57 @@
       </div>
     </section>
 
+    <!-- SPORTS -->
+    <section id="sports" class="section container">
+      <div class="section-head">
+        <p class="section-kicker">04 — Sports &amp; Interests</p>
+        <h2 class="section-title">Sports lover, <em>on and off the board.</em></h2>
+        <p class="section-subcopy" style="margin-top: 14px;">
+          I love playing sports. They keep me sharp, fit and team-minded — and the same patience helps me with code.
+        </p>
+      </div>
+
+      <div class="sports-grid">
+        <article class="sport-card reveal">
+          <div class="sport-top">
+            <span class="sport-icon" aria-hidden="true">♞</span>
+            <span class="sport-pill">Highest rating 1300</span>
+          </div>
+          <h3 class="sport-title">Chess.com</h3>
+          <p class="sport-desc">
+            I play chess regularly on Chess.com. My highest rating is <strong>1300</strong>. Chess taught me to plan ahead, stay patient and think before I move.
+          </p>
+        </article>
+
+        <article class="sport-card sport-card-accent reveal">
+          <div class="sport-top">
+            <span class="sport-icon" aria-hidden="true">🏐</span>
+            <span class="sport-pill pill-solid">Silver medal</span>
+          </div>
+          <h3 class="sport-title">Volleyball — GC 2.0</h3>
+          <p class="sport-desc">
+            I was part of the college volleyball team. We won a <strong>silver medal</strong> at <strong>GC 2.0</strong>, our college sports tournament.
+          </p>
+        </article>
+
+        <article class="sport-card reveal">
+          <div class="sport-top">
+            <span class="sport-icon" aria-hidden="true">⚡</span>
+            <span class="sport-pill">Always in the game</span>
+          </div>
+          <h3 class="sport-title">Sports lover</h3>
+          <p class="sport-desc">
+            I enjoy playing sports and staying active. From a chess board to a volleyball court, I like activities that need focus, energy and teamwork.
+          </p>
+        </article>
+      </div>
+    </section>
+
     <!-- CURRENTLY LEARNING -->
     <section id="learning" class="section container">
       <div class="panel">
         <div class="panel-head">
-          <p class="section-kicker kicker-lime">04 — Currently Learning</p>
+          <p class="section-kicker kicker-lime">05 — Currently Learning</p>
           <h2 class="section-title title-light">Next chapters in my <em>study log</em></h2>
         </div>
 
@@ -489,7 +548,7 @@
     <!-- CONTACT -->
     <section id="contact" class="section container contact-section">
       <div class="contact-head">
-        <p class="section-kicker">05 — Contact</p>
+        <p class="section-kicker">06 — Contact</p>
         <h2 class="contact-title">Let’s connect and <em>build together.</em></h2>
         <p class="contact-desc">
           Open to internships, mentors and collaborative learning. Reach me by email or connect on LinkedIn.

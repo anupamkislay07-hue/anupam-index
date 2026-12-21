@@ -1,16 +1,44 @@
 /* ==========================================================================
    ANUPAM KISLAY — INTERACTION SCRIPT
-   Progress bar, sticky header, mobile menu, active nav, filters, reveal
+   Theme toggle, progress bar, sticky header, mobile menu, active nav,
+   filters, reveal
    ========================================================================== */
 
 (function () {
+  const root = document.documentElement;
   const header = document.getElementById('siteHeader');
   const progress = document.getElementById('scrollProgress');
+  const themeToggle = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const mobileNav = document.getElementById('mobileNav');
   const mobileLinks = Array.from(document.querySelectorAll('.mobile-nav-link'));
   const navLinks = Array.from(document.querySelectorAll('.nav-links a[data-nav]'));
   const sections = Array.from(document.querySelectorAll('section[id]'));
+
+  // 0. Theme Toggle (light is default)
+  function applyTheme(theme) {
+    root.setAttribute('data-theme', theme);
+    if (themeToggle) {
+      const next = theme === 'light' ? 'dark' : 'light';
+      themeToggle.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+      themeToggle.setAttribute('title', 'Switch to ' + next + ' theme');
+    }
+    if (themeIcon) themeIcon.textContent = theme === 'light' ? '☾' : '☀';
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F3EC' : '#0A0C0F');
+  }
+
+  let currentTheme = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  applyTheme(currentTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+      applyTheme(currentTheme);
+      try { localStorage.setItem('ak-theme', currentTheme); } catch (e) {}
+    });
+  }
 
   // 1. Sticky Header + Scroll Progress
   function onScroll() {
