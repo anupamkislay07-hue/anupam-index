@@ -1,6 +1,6 @@
 /* ==========================================================================
    ANUPAM KISLAY — PORTFOLIO
-   Clean one-page layout with warm orange and teal accents
+   Clean one-page layout with indigo and violet accents
    ========================================================================== */
 
 /* 1. Reset default spacing and make sizing predictable */
@@ -16,15 +16,15 @@ html {
 
 body {
     font-family: system-ui, -apple-system, sans-serif;
-    background: linear-gradient(to bottom, #ffffff, #fff7ed);
-    color: #0f172a;
+    background: linear-gradient(to bottom, #ffffff, #eef2ff);
+    color: #1e1b4b;
     line-height: 1.6;
 }
 
 /* 2. Top Navigation Bar */
 header {
     background-color: #ffffff;
-    border-bottom: 1px solid #fed7aa;
+    border-bottom: 1px solid #c7d2fe;
     padding: 18px 20px;
 }
 
@@ -41,7 +41,7 @@ header {
 .logo {
     font-size: 22px;
     font-weight: bold;
-    color: #c2410c;
+    color: #4338ca;
     text-decoration: none;
 }
 
@@ -59,7 +59,7 @@ header {
 }
 
 .nav-links a:hover {
-    color: #c2410c;
+    color: #4338ca;
 }
 
 /* 3. Main Layout & Hero */
@@ -75,7 +75,7 @@ main {
 }
 
 .tag {
-    color: #0f766e;
+    color: #6d28d9;
     font-size: 14px;
     font-weight: bold;
     margin-bottom: 8px;
@@ -101,7 +101,7 @@ main {
 /* 4. Buttons */
 .btn {
     display: inline-block;
-    background: linear-gradient(to right, #9a3412, #ea580c);
+    background: linear-gradient(to right, #312e81, #4f46e5);
     color: #ffffff;
     padding: 11px 22px;
     border-radius: 6px;
@@ -110,17 +110,17 @@ main {
 }
 
 .btn:hover {
-    background: #9a3412;
+    background: #312e81;
 }
 
 .btn-secondary {
     background: #ffffff;
-    color: #0f766e;
-    border: 1px solid #0f766e;
+    color: #4338ca;
+    border: 1px solid #4338ca;
 }
 
 .btn-secondary:hover {
-    background: #f0fdfa;
+    background: #eef2ff;
 }
 
 .btn-row {
@@ -139,7 +139,7 @@ main {
     font-size: 26px;
     margin-bottom: 20px;
     padding-bottom: 6px;
-    border-bottom: 3px solid #c2410c;
+    border-bottom: 3px solid #4338ca;
     display: inline-block;
 }
 
@@ -153,13 +153,17 @@ main {
 }
 
 .card:hover {
-    border-color: #c2410c;
+    border-color: #4338ca;
 }
 
 .card h3 {
-    color: #0f172a;
+    color: #1e1b4b;
     font-size: 20px;
     margin-bottom: 8px;
+}
+
+.card p + p {
+    margin-top: 8px;
 }
 
 .muted {
@@ -169,7 +173,7 @@ main {
 }
 
 .project-link {
-    color: #c2410c;
+    color: #4338ca;
     text-decoration: none;
     font-weight: bold;
 }
@@ -192,8 +196,8 @@ main {
 
 .skill-item {
     background-color: #ffffff;
-    color: #0f766e;
-    border: 1px solid #99f6e4;
+    color: #3730a3;
+    border: 1px solid #c7d2fe;
     border-radius: 6px;
     padding: 10px 16px;
     font-weight: bold;
@@ -203,7 +207,7 @@ main {
 footer {
     text-align: center;
     padding: 28px 20px;
-    border-top: 1px solid #fed7aa;
+    border-top: 1px solid #c7d2fe;
     color: #475569;
     font-size: 14px;
     margin-top: 20px;

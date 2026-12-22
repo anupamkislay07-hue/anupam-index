@@ -10,7 +10,11 @@ Personal portfolio and one-page resume for **Anupam Kislay**, student at Newton 
 
 ## Highlights
 - Completed all 5 rounds of the Hugging Face Course (`nst-org/huggingface-course`).
-- Clean one-page portfolio with a warm orange and teal theme.
+- Sports lover: Chess.com highest rating **1300**.
+- Silver medal in college volleyball at **GC 2.0**.
+- Education: Newton School of Technology (BTech AI & ML), D.S. College (Class 12), Manipal Public School (Class 10).
+- Date of birth: 15/08/2007.
+- Clean one-page portfolio with an indigo and violet theme.
 
 ## Featured Coursework (`nst-org/huggingface-course`)
 - Round 01 — Understand: [PR #29](https://github.com/nst-org/huggingface-course/pull/29)
@@ -21,5 +25,5 @@ Personal portfolio and one-page resume for **Anupam Kislay**, student at Newton 
 
 ## Files
 - `index.html` — portfolio page
-- `resume.html` — one-page resume (print / save as PDF)
+- `resume.html` — one-page resume (print / save as PDF, clean blue layout)
 - `styles.css` — portfolio styles
