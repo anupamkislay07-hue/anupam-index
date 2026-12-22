@@ -113,17 +113,6 @@
       gap: 16px;
     }
 
-    .avatar {
-      width: 70px;
-      height: 70px;
-      border-radius: 18px;
-      object-fit: cover;
-      object-position: center 14%;
-      border: 2px solid var(--lime);
-      box-shadow: 0 8px 20px rgba(20, 24, 29, 0.12);
-      flex-shrink: 0;
-    }
-
     .name {
       margin: 0;
       font-weight: 700;
@@ -321,60 +310,6 @@
 
     .pr-table a:hover { text-decoration: underline; }
 
-    /* Sports cards */
-    .sports-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .sports-row li {
-      padding: 12px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--rule);
-      background: var(--soft);
-    }
-
-    .sports-row li.sport-highlight {
-      background: linear-gradient(150deg, #FFFFFF 0%, #F6F9EA 100%);
-      border-color: #D7E6A8;
-    }
-
-    .sport-pill {
-      display: inline-block;
-      margin-bottom: 6px;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: #FFFFFF;
-      border: 1px solid var(--rule);
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      font-weight: 600;
-      color: var(--lime-text);
-    }
-
-    .sports-row li.sport-highlight .sport-pill {
-      background: var(--lime);
-      border-color: var(--lime);
-      color: var(--lime-ink);
-    }
-
-    .sports-row strong {
-      display: block;
-      font-size: 0.88rem;
-      color: var(--ink);
-    }
-
-    .sports-row span.sport-note {
-      display: block;
-      margin-top: 2px;
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-
     .learning-list {
       margin: 0;
       padding: 0;
@@ -410,7 +345,6 @@
       .contact-col { align-items: flex-start; }
       .resume-body { padding: 22px 20px 26px; }
       .edu-row { flex-direction: column; gap: 4px; }
-      .sports-row,
       .learning-list { grid-template-columns: 1fr; }
       .pr-table, .pr-table tbody, .pr-table tr, .pr-table td { display: block; width: 100%; }
       .pr-table thead { display: none; }
@@ -441,7 +375,6 @@
         print-color-adjust: exact;
       }
       .resume-header::before { height: 4px; }
-      .avatar { width: 52px; height: 52px; border-radius: 13px; }
       .name { font-size: 1.9rem; }
       .tagline { margin-top: 6px; font-size: 8pt; }
       .resume-body { padding: 12px 18px 4px; }
@@ -449,9 +382,6 @@
       .block-title { margin-bottom: 6px; font-size: 7.6pt; }
       .summary { font-size: 9.2pt; }
       .pr-table th, .pr-table td { padding: 3px 6px; font-size: 8.4pt; }
-      .sports-row li { padding: 8px 10px; }
-      .sports-row strong { font-size: 8.8pt; }
-      .sports-row span.sport-note { font-size: 7.8pt; }
       .learning-list li { padding: 6px 9px; font-size: 8pt; }
       .learning-list strong { font-size: 8.4pt; }
       .skill-pills li { padding: 3px 8px; font-size: 7.6pt; }
@@ -470,15 +400,13 @@
   <main class="sheet">
     <header class="resume-header">
       <div class="identity">
-        <img class="avatar" src="./assets/anupam.jpg" alt="Anupam Kislay" width="70" height="70" />
         <div>
           <h1 class="name">Anupam <em>Kislay</em></h1>
           <p class="tagline">Student · Newton School of Technology · AI, ML &amp; Open Source</p>
           <div class="header-tags">
             <span>Open to internships</span>
-            <span>Sports lover</span>
-            <span>Chess.com · 1300</span>
-            <span>GC 2.0 silver medal</span>
+            <span>5 coursework rounds completed</span>
+            <span>Open-source learner</span>
           </div>
         </div>
       </div>
@@ -494,7 +422,7 @@
       <section class="block">
         <h2 class="block-title">Summary</h2>
         <p class="summary">
-          First-year student at <strong>Newton School of Technology</strong> interested in Artificial Intelligence, Machine Learning, Python and open-source development. Completed five structured Hugging Face coursework rounds, each submitted as a pull request for instructor review. A <strong>sports lover</strong>: <strong>1300</strong> highest rating on Chess.com and a <strong>silver medal</strong> in college volleyball at GC 2.0.
+          First-year student at <strong>Newton School of Technology</strong> interested in Artificial Intelligence, Machine Learning, Python and open-source development. Completed five structured Hugging Face coursework rounds, each submitted as a pull request for instructor review.
         </p>
       </section>
 
@@ -570,27 +498,6 @@
           </tbody>
         </table>
         </div>
-      </section>
-
-      <section class="block">
-        <h2 class="block-title">Sports &amp; Interests</h2>
-        <ul class="sports-row">
-          <li class="sport-highlight">
-            <span class="sport-pill">Silver medal</span>
-            <strong>Volleyball — GC 2.0</strong>
-            <span class="sport-note">Won silver with the college team at GC 2.0, our college sports tournament.</span>
-          </li>
-          <li>
-            <span class="sport-pill">Highest rating 1300</span>
-            <strong>Chess.com</strong>
-            <span class="sport-note">Regular chess player. Highest rating 1300. Builds patience and planning.</span>
-          </li>
-          <li>
-            <span class="sport-pill">Always active</span>
-            <strong>Sports lover</strong>
-            <span class="sport-note">Loves playing sports and staying fit, sharp and team-minded.</span>
-          </li>
-        </ul>
       </section>
 
       <section class="block">
