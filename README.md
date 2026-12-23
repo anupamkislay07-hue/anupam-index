@@ -27,5 +27,5 @@ Personal portfolio and one-page resume for **Anupam Kislay**, student at Newton 
 - `index.html` — portfolio page
 - `resume.html` — one-page resume (print / save as PDF, clean blue layout)
 - `styles.css` — portfolio styles
-- `assets/anupam-photo-portfolio.jpg` — photo used in the portfolio hero
-- `assets/anupam-photo-resume.jpg` — photo used in the resume header
+- `assets/anupam-photo.jpg` — full blazer portrait photo
+- `assets/anupam-photo-circle.jpg` — square circle crop used in the portfolio hero and resume header
