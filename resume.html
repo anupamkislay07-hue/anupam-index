@@ -65,6 +65,26 @@
     }
 
     /* Header */
+    .resume-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .resume-head-text { flex: 1; min-width: 0; }
+
+    .resume-photo {
+      flex: 0 0 auto;
+      width: 104px;
+      height: 132px;
+      object-fit: cover;
+      object-position: top;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      background: #ffffff;
+    }
+
     .name {
       margin: 0;
       font-size: 34px;
@@ -135,6 +155,8 @@
     /* Small screens */
     @media (max-width: 640px) {
       .sheet { margin: 12px; padding: 28px 22px 32px; }
+      .resume-head { gap: 14px; }
+      .resume-photo { width: 84px; height: 108px; }
       .name { font-size: 28px; }
       .headline { font-size: 16px; }
       .toolbar { padding: 12px 12px 0; }
@@ -156,6 +178,8 @@
         padding: 0;
         box-shadow: none;
       }
+      .resume-head { gap: 16pt; }
+      .resume-photo { width: 26mm; height: 33mm; border-radius: 2px; }
       .name { font-size: 21pt; }
       .headline { font-size: 12pt; margin: 4pt 0 6pt; }
       .contact { font-size: 9.5pt; line-height: 1.45; }
@@ -175,16 +199,19 @@
   </div>
 
   <main class="sheet">
-    <header>
-      <h1 class="name">Anupam Kislay</h1>
-      <p class="headline">AI/ML &amp; Software Development Internship Candidate</p>
-      <p class="contact">
-        <a href="mailto:anupamkislay07@gmail.com">anupamkislay07@gmail.com</a> |
-        GitHub: <a href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer">github.com/anupamkislay07-hue</a><br />
-        LinkedIn: <a href="https://www.linkedin.com/in/anupam-kislay-069456435/" target="_blank" rel="noopener noreferrer">linkedin.com/in/anupam-kislay-069456435</a><br />
-        Portfolio: <a href="https://anupamkislay07-hue.github.io/anupam-index/" target="_blank" rel="noopener noreferrer">anupamkislay07-hue.github.io/anupam-index</a> |
-        DOB: 15/08/2007
-      </p>
+    <header class="resume-head">
+      <div class="resume-head-text">
+        <h1 class="name">Anupam Kislay</h1>
+        <p class="headline">AI/ML &amp; Software Development Internship Candidate</p>
+        <p class="contact">
+          <a href="mailto:anupamkislay07@gmail.com">anupamkislay07@gmail.com</a> |
+          GitHub: <a href="https://github.com/anupamkislay07-hue" target="_blank" rel="noopener noreferrer">github.com/anupamkislay07-hue</a><br />
+          LinkedIn: <a href="https://www.linkedin.com/in/anupam-kislay-069456435/" target="_blank" rel="noopener noreferrer">linkedin.com/in/anupam-kislay-069456435</a><br />
+          Portfolio: <a href="https://anupamkislay07-hue.github.io/anupam-index/" target="_blank" rel="noopener noreferrer">anupamkislay07-hue.github.io/anupam-index</a> |
+          DOB: 15/08/2007
+        </p>
+      </div>
+      <img class="resume-photo" src="assets/anupam-photo-resume.jpg" alt="Anupam Kislay" width="326" height="420">
     </header>
 
     <section class="section">
